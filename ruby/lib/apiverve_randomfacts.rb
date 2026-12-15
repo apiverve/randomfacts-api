@@ -4,6 +4,6 @@ require_relative "apiverve_randomfacts/client"
 
 module APIVerve
   module Randomfacts
-    VERSION = "1.2.7"
+    VERSION = "1.2.8"
   end
 end
